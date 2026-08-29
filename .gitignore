@@ -1,0 +1,27 @@
+# Secrets / environment
+.env
+*.env
+secrets.toml
+
+# Large data & precomputed embeddings (not committed)
+data/
+embeddings/
+*.xlsx
+*.csv
+
+# Runtime cache
+route_cache.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
