@@ -70,3 +70,8 @@ python app.py
 ## Author
 
 Ahmad Wasim Wardak — MSc Applied Artificial Intelligence, London South Bank University.
+
+## APP Screenshot
+
+<img width="2000" height="1026" alt="image" src="https://github.com/user-attachments/assets/d0b31469-bbe8-471e-8f9f-82ff74dfd156" />
+
